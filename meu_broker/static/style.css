@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.navbar {
+    background: #111;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.logo { font-size: 22px; font-weight: bold; }
+
+.hero {
+    height: 400px;
+    background: linear-gradient(to right, #0a0a0a, #222);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+.hero h1 { font-size: 42px; }
+.hero p { font-size: 20px; }
+
+.btn-primary {
+    padding: 12px 25px;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.section { padding: 50px; }
+
+table {
+    width: 70%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 0 5px #aaa;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.login-box {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
